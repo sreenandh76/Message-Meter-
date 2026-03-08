@@ -8,6 +8,7 @@ A responsive real-time character counter built using **HTML, CSS, and JavaScript
 
 Here’s my live website link:
 
+https://sreenandh76.github.io/Message-Meter-/
 
 ## Features
 
